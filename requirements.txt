@@ -1,0 +1,17 @@
+dotenv
+sentence-transformers
+scikit-learn
+matplotlib
+umap-learn
+langchain-groq
+langchain-core
+python-dotenv
+
+
+
+
+
+
+
+
+
